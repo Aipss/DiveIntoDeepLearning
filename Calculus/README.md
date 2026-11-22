@@ -58,11 +58,11 @@
 |2.2 The Derivative as a Function| :o: | :o: | 2026.11.7 |
 |2.3 Differentiation Formulas| :o: | :o: | 2026.11.9 |
 |2.4 Derivatives of Trigonometric Functions| :o: | :o: | 2026.11.11 |
-|2.5 The Chain Rule| :o: |  | 2026.11.13 |
+|2.5 The Chain Rule| :o: | :o: | 2026.11.13 |
 |2.6 Implicit Differentiation| :o: |  | 2026.11.14 |
-|2.7 Rates of Change in the Natural and Social Science| |  |  |
-|2.8 Related Rates| |  |  |
-|2.9 Linear Approximations and Differentials| |  |  |
+|2.7 Rates of Change in the Natural and Social Science| :o: |  | 2026.11.16 |
+|2.8 Related Rates| :o: |  | 2026.11.18 |
+|2.9 Linear Approximations and Differentials| :o: |  | 2026.11.19 |
 |2: Review| |  |  |
 |Problems Plus| |  |  |
 
