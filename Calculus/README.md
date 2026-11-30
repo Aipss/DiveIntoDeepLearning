@@ -61,7 +61,7 @@
 |2.5 The Chain Rule| :o: | :o: | 2026.11.13 |
 |2.6 Implicit Differentiation| :o: | :o: | 2026.11.14 |
 |2.7 Rates of Change in the Natural and Social Science| :o: | :o: | 2026.11.16 |
-|2.8 Related Rates| :o: |  | 2026.11.18 |
+|2.8 Related Rates| :o: | :o: | 2026.11.18 |
 |2.9 Linear Approximations and Differentials| :o: |  | 2026.11.19 |
 |2: Review| |  |  |
 |Problems Plus| |  |  |
