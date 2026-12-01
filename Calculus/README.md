@@ -24,28 +24,6 @@
     > 2. 后面学习微分、积分的线性时，回头联系极限的线性性质。   
     > 3. 继续阅读第二章并完成习题，大约也是两到三周的时间。
 
-#### Task 2: [Chapter 2 Derivatives](./Chapter2_Derivatives.ipynb)
-- Start Date: 2026-11-1 Morning
-- Finish Date: 
-    - [ ] Reading: 2.2 The Derivative as a Function
-    - [ ] Exercises: 2.2 The Derivative as a Function
-- Task Details
-    > 非常高兴看到你完成了第一章的练习，我们可以下周约个时间听你讲讲对第一章的理解。   
-    > 阅读 Chapter 2 并完成以下练习。   
-
-    > Chapter 2 — Derivatives   
-    > 2.1: 61   
-    > 2.2: 47, 50, 56, 59, 61   
-    > 2.3: 45, 85, 86, 102, 105   
-    > 2.4: 17, 19, 20   
-    > 2.5: 71, 79, 81, 84, 89   
-    > 2.6: 41, 44, 48, 53, 56   
-    > 2.7: 11, 31, 33   
-    > 2.8: 34, 38, 40   
-    > 2.9: 35, 37, 41   
-    > Review True-False Quiz: 1, 7   
-    > Review Exercises: 55   
-
 ### Reading
 
 <!-- The total page is set to 1460 -->
@@ -63,11 +41,31 @@
 |2.7 Rates of Change in the Natural and Social Science| :o: | :o: | 2026.11.16 |
 |2.8 Related Rates| :o: | :o: | 2026.11.18 |
 |2.9 Linear Approximations and Differentials| :o: | :o: | 2026.11.19 |
-|2: Review| |  |  |
+|2: Review| | :o: |  |
 |Problems Plus| |  |  |
 
 ## History
 ### Tasks
+#### Task 2: [Chapter 2 Derivatives](./Chapter2_Derivatives.ipynb)
+- Start Date: 2026-11-1 Morning
+- Finish Date: 2026-12-1 Night
+- Task Details
+    > 非常高兴看到你完成了第一章的练习，我们可以下周约个时间听你讲讲对第一章的理解。   
+    > 阅读 Chapter 2 并完成以下练习。   
+
+    > Chapter 2 — Derivatives   
+    > 2.1: 61   
+    > 2.2: 47, 50, 56, 59, 61   
+    > 2.3: 45, 85, 86, 102, 105   
+    > 2.4: 17, 19, 20   
+    > 2.5: 71, 79, 81, 84, 89   
+    > 2.6: 41, 44, 48, 53, 56   
+    > 2.7: 11, 31, 33   
+    > 2.8: 34, 38, 40   
+    > 2.9: 35, 37, 41   
+    > Review True-False Quiz: 1, 7   
+    > Review Exercises: 55   
+
 #### Task 1.2 微积分第一章作业：请完整订正
 - Start Date: 2026-11-3 noon
 - Finish Date: 2026-11-7 night
