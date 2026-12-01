@@ -1,6 +1,6 @@
 # Chapter 2: Derivatives 作业批改
 
-范围为 §2.1–§2.9 已提交的 Exercises 和 Chapter Review。各节后的 Project 按约定跳过，Problems Plus 只有标题。[Notebook 快照](https://github.com/Aipss/DiveIntoDeepLearning/blob/852e74be50c6d8a6af26ba5816b5ceaa869a4705/Calculus/Chapter2_Derivatives.ipynb) · [本版累计知识边界](https://github.com/Aipss/DiveIntoDeepLearning/blob/852e74be50c6d8a6af26ba5816b5ceaa869a4705/Calculus/Dot-review/Cumulative_Knowledge_Set/stewart-chapter-2-derivatives.md)
+范围为 §2.1–§2.9 已提交的 Exercises 和 Chapter Review。本次追加批改四个 Project，§2.1 Writing Project 继续延后，Problems Plus 只有标题。[Notebook 快照](https://github.com/Aipss/DiveIntoDeepLearning/blob/852e74be50c6d8a6af26ba5816b5ceaa869a4705/Calculus/Chapter2_Derivatives.ipynb) · [本版累计知识边界](https://github.com/Aipss/DiveIntoDeepLearning/blob/852e74be50c6d8a6af26ba5816b5ceaa869a4705/Calculus/Dot-review/Cumulative_Knowledge_Set/stewart-chapter-2-derivatives.md)
 
 建议先独立订正四处：§2.1 第 61(c) 题重新采样；§2.2 第 56(b) 题检查立方差；§2.8 第 40 题把每一个导数的自变量写出来；§2.9 第 35(b) 题比较精确增量与微分。下面的数值可在重做后核对。
 
@@ -68,3 +68,38 @@
 - **True-False Quiz 1｜正确。** |x| 在零点连续，左右导数 −1、1 不同，一例即足够。补全连续性证明里漏写的左极限被作用函数。数学英语用 limit。
 - **True-False Quiz 7｜判断正确。** 分段推导可用，但“≠”并非在写出的每个区间处处成立。一个直接反例是 x=−2：左边为 −3，右边为 3。
 - **Exercises 55｜正确。** a=−2/3、b=14/3、c=0 同时满足点值和两条斜率条件。
+
+## Chapter 2 Project 补评
+
+已核对四个 Project 的题干、推导和绘图代码。下列页码为印刷页 / PDF 页。[本次提交的 Notebook](https://github.com/Aipss/DiveIntoDeepLearning/blob/66a3bebba76e643d9a58ce3cf28f462a3eb592aa/Calculus/Chapter2_Derivatives.ipynb)
+
+### §2.3 Applied Project: Building a Better Roller Coaster（144 / 176）
+
+- **1(a)–(d)｜建模、绘图和落差正确，(b) 末行抄错。** 三个条件是 f(0)=0、f′(0)=0.8、f′(100)=−1.6。你求得 a=−0.012，代码也用了这个值；末行的 −0.014 应改为 −0.012。于是 Q=(100,−40)，两点高差为 40 ft。
+- **2(a)｜匹配条件正确，展开式有一处漏平方。** x=90 处 h(90) 的二次项应为 8100q，你最后整理成了 90q。可把右侧三次式的二次项系数另记为 q₂，以免与中间的函数 q(x) 混淆。
+- **2(b)｜三个多项式的系数正确。** 它们满足原始的匹配条件。题目标有 CAS，Notebook 给出了结果；补一行求解调用或精确代回的结果，就能区分实际求解的方程与 (a) 的抄写误差。
+- **2(c)｜绘图公式需修订，并补比较。** 代码把 g 的三次项分母写成 2550，手算的 2250 才正确。先核对 g(10)=q(10)=68/9，再重画。第一种设计在接点处斜率连续，但二阶导数从 0 跳至 −0.024 或跳回 0；第二种设计在四个接点连二阶导数也相等。这就是两图轮廓相似时仍值得说明的改进。
+
+### §2.5 Applied Project: Where Should a Pilot Start Descent?（161 / 193）
+
+- **1｜正确。** 两端高度和水平切线共给出四个条件，得到 P(x)=h[3(x/l)²−2(x/l)³]。
+- **2｜加速度表达式正确，补绝对值和取等位置。** 首行求导符号写 d/dt。由水平速度恒定，aᵧ=(6hv²/l²)(1−2x/l)。在 0≤x≤l 上，括号从 1 变到 −1，两端都达到最大绝对值，所以全程满足约束的充要条件是 6hv²/l²≤k。这样也检查了负加速度一端。
+- **3｜单位换算和根式正确，数值算错。** 按你写出的根式重新开平方，最短水平距离约为 **64.52 mi**，20.40 mi 过短。写明“至少”，因为模型也允许更远处开始下降。
+- **4｜代码正确。** 你在画图时用根式重新计算 l，因此图对应正确的最短距离。建议标上横纵轴单位 mi，并指出下降方向从 x=l 到 x=0。
+
+### §2.6 Laboratory Project: Families of Implicit Curves（168–169 / 200–201）
+
+- **1(a)｜九个交点正确。** 放大图沿用了覆盖 [−20,20] 的 100 点网格，网格间距约 0.40，局部窗口横宽仅 0.6。请在放大窗口重新生成网格后绘制，两条很近的分支才有足够的采样点。
+- **1(b)｜已画多个参数，补上共同性质。** 把方程写成 A(x,y)=cB(x,y)。c=0 与 c=2 的公共点同时满足 A=B=0，因此这九个点落在每一条曲线上。这里直接减去两条方程比继续尝试更多 c 更有说服力。
+- **2(a)｜已画图，补参数变化的描述。** 四个轴截点固定。c=0 给出单位圆；c>0 越大，第一象限中固定 0<x<1 时的 y 越小，其余象限由对称性得到。负参数还会出现外侧分支；可用 y²=(1−x²)/(1+cx²) 判断哪些区间有实点，分母为零时回原式检查。
+- **2(b)｜证明正确。** c=−1 时化为 (1−x²)(1−y²)=0，恰好是 x=±1 与 y=±1 四条直线。英文描述删去 approximately。
+- **2(c)｜要从一般 c 开始。** 你在特例中的隐式求导直到最后解方程前都正确；最后一步取了倒数并漏了负号。一般式为 y′=−x(1+cy²)/[y(1+cx²)]，只在分母非零时使用。令 c=−1：水平支上除交点外斜率为 0；竖直支没有有限的 dy/dx；四个交点各有两条分支，整条曲线在那里没有唯一切线。与 (b) 的图形吻合。
+
+### §2.9 Laboratory Project: Taylor Polynomials（194–195 / 226–227）
+
+- **1｜正确。** P=1−x²/2，三条曲线已同图绘制。英文结论可写 “Near zero, the quadratic approximation stays close to the cosine curve over a wider interval.”
+- **2｜图估合理，若要求完整区间需细化端点。** 你给出的 ±1.25 是保守读数。取 E(x)=cos x−1+x²/2，数值解 E(x)=0.1 得正边界约 1.261242，负边界由对称性得到。若按误差≤0.1，包含两端；若按严格小于，则去掉两端。
+- **3｜正确。** 以 x−a 为变量，依次代入 a 即得 A、B、2C，直接满足题设的三个匹配条件。
+- **4｜公式和图正确。** 二次项系数为 −1/64。结论限定为“在展开点 1 附近”；例如 x=2 时，真值约 2.23607，线性估计 2.25，二次估计 2.234375。
+- **5｜远端只有题干，缺独立推导。** 提示：把第 j 项写成 cⱼ(x−a)ʲ。求 k 次导后令 x=a，分别考虑 j<k、j=k、j>k。只剩下 k!cₖ，再与 f⁽ᵏ⁾(a) 匹配。本项目要求的是有限多项式，不需用 Chapter 11 的级数理论。
+- **6｜八次式和四个多项式的代码正确，图窗与文字结论待补。** 题目指定横轴 [−5,5]、纵轴 [−1.4,1.4]。当前代码横向采到 ±2.5π、纵向设为 ±1.5。重画后比较从中心向外多远开始出现可见偏差；可以说明在 0 附近升阶后贴合区间扩大，不必声称窗口内处处都是高阶更准。
